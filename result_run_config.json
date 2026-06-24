@@ -1,0 +1,67 @@
+{
+  "experiment": "all",
+  "selected_experiments": [
+    "main",
+    "ablation",
+    "seq-weight"
+  ],
+  "datasets": [
+    "riboswitch",
+    "miRNA",
+    "three_segment",
+    "four_segment",
+    "combined"
+  ],
+  "project_root": "/home/ge/projects/rna_align_paper_working/rna_align_minimal_repro",
+  "benchmark_root": "/home/ge/projects/rna_align_paper_working/rna_align_minimal_repro/data/benchmarks",
+  "v7": "/home/ge/projects/rna_align_paper_working/rna_align_minimal_repro/V7_bpRNA_align_plus.py",
+  "out_dir": "/home/ge/projects/rna_align_paper_working/rna_align_minimal_repro/results/reproduction_runs/submission_paper_full_20260612_124656",
+  "base_config": {
+    "band": 25,
+    "seq_weight": "0.55",
+    "seq_weight_values": [
+      "0.0",
+      "0.2",
+      "0.4",
+      "0.6",
+      "0.8",
+      "1.0"
+    ],
+    "w_global_self": "0.6",
+    "w_local_self": "0.3",
+    "w_token": "0.1",
+    "local_gap_penalty": "-2.0",
+    "normalization": "minmax_offdiag",
+    "preference": "median",
+    "damping": "0.5",
+    "max_iter": "500",
+    "convergence_iter": "50",
+    "random_state": "0"
+  },
+  "ablation_configs": [
+    {
+      "name": "global",
+      "w_global_self": "1.0",
+      "w_local_self": "0.0",
+      "w_token": "0.0"
+    },
+    {
+      "name": "global_local",
+      "w_global_self": "0.7",
+      "w_local_self": "0.3",
+      "w_token": "0.0"
+    },
+    {
+      "name": "global_token",
+      "w_global_self": "0.7",
+      "w_local_self": "0.0",
+      "w_token": "0.3"
+    },
+    {
+      "name": "global_local_token",
+      "w_global_self": "0.6",
+      "w_local_self": "0.3",
+      "w_token": "0.1"
+    }
+  ]
+}
